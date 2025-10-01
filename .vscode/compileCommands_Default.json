@@ -1,0 +1,26 @@
+[
+	{
+		"file": "C:\\Users\\HMasataka\\Documents\\Unreal Projects\\UnrealPlayground\\Source\\UnrealPlayground\\UnrealPlayground.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\HMasataka\\Documents\\Unreal Projects\\UnrealPlayground\\.vscode\\compileCommands_Default\\UnrealPlayground.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\HMasataka\\Documents\\Unreal Projects\\UnrealPlayground\\Source\\UnrealPlayground\\UnrealPlayground.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\HMasataka\\Documents\\Unreal Projects\\UnrealPlayground\\.vscode\\compileCommands_Default\\UnrealPlayground.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\HMasataka\\Documents\\Unreal Projects\\UnrealPlayground\\Source\\UnrealPlayground\\UnrealPlayground.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.42.34433\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\HMasataka\\Documents\\Unreal Projects\\UnrealPlayground\\.vscode\\compileCommands_Default\\UnrealPlayground.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	}
+]
